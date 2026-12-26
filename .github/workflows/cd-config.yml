@@ -12,6 +12,9 @@ permissions: {}
 jobs:
   publish:
     name: Build and deploy
+    # Release secrets live in this environment; its deployment policy allows main
+    # (snapshots) and release tags only.
+    environment: maven-central
     permissions:
       contents: read
     runs-on: ubuntu-latest
