@@ -36,7 +36,7 @@
     <jar.plugin.version>3.5.1</jar.plugin.version>
     <javadoc.plugin.version>3.12.0</javadoc.plugin.version>
     <license.plugin.version>5.1.2</license.plugin.version>
-    <owasp.plugin.version>13.0.0</owasp.plugin.version>
+    <owasp.plugin.version>13.1.0</owasp.plugin.version>
     <projectinfo.plugin.version>3.9.0</projectinfo.plugin.version>
     <pmd.plugin.version>3.28.0</pmd.plugin.version>
     <release.plugin.version>3.3.1</release.plugin.version>
@@ -44,12 +44,12 @@
     <site.plugin.version>3.22.0</site.plugin.version>
     <sonar.plugin.version>5.9.0.7382</sonar.plugin.version>
     <sonatype.plugin.version>0.12.0</sonatype.plugin.version>
-    <source.plugin.version>3.4.0</source.plugin.version>
+    <source.plugin.version>3.5.0</source.plugin.version>
     <surefire.plugin.version>3.7.0</surefire.plugin.version>
     <guava.version>33.8.0-jre</guava.version>
 
     <!-- tooling -->
-    <checkstyle.tool.version>14.5.0</checkstyle.tool.version>
+    <checkstyle.tool.version>14.6.0</checkstyle.tool.version>
 
     <!-- testing -->
     <junit.version>6.1.3</junit.version>
